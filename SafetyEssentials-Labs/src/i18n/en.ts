@@ -1,7 +1,7 @@
 // English copy. es.ts must match this shape (checked by `npm run check`).
 const en = {
   meta: {
-    title: "SafeTrust — Rental escrow for homes and hotels on Stellar",
+    title: "SafetyEssentials Labs — Rental escrow for homes and hotels on Stellar",
     description:
       "Book homes and hotels with rent and deposits held in a smart contract on Stellar. Hosts are paid after check-in, guests get their deposit back after check-out.",
   },
@@ -13,7 +13,7 @@ const en = {
       rentals: "Rentals",
       faq: "FAQ",
     },
-    logoAlt: "SafeTrust logo",
+    logoAlt: "SafetyEssentials Labs logo",
     openMenu: "Open navigation menu",
     closeMenu: "Close navigation menu",
     language: "Language",
@@ -39,7 +39,7 @@ const en = {
   },
 
   hero: {
-    ariaLabel: "SafeTrust rental escrow for homes and hotels",
+    ariaLabel: "SafetyEssentials Labs rental escrow for homes and hotels",
     badge: "Built on Stellar",
     headline: "Rentals with escrow you can",
     headlineAccent: "trust.",
@@ -177,10 +177,10 @@ const en = {
   },
 
   benefits: {
-    eyebrow: "WHY SAFETRUST",
+    eyebrow: "WHY SAFETYESSENTIALS LABS",
     headline: "Key benefits for",
     headlineAccent: "guests and hosts",
-    subtitle: "Eight reasons to rent with SafeTrust instead of sending money to a stranger.",
+    subtitle: "Eight reasons to rent with SafetyEssentials Labs instead of sending money to a stranger.",
     tabsLabel: "Feature categories",
     tabs: { all: "All", security: "Security", payments: "Payments", trust: "Trust" },
     features: {
@@ -200,7 +200,7 @@ const en = {
   },
 
   howItWorks: {
-    ariaLabel: "How a SafeTrust rental escrow works",
+    ariaLabel: "How a SafetyEssentials Labs rental escrow works",
     eyebrow: "HOW IT WORKS",
     headline: "Four steps.",
     headlineAccent: "Zero middlemen.",
@@ -222,7 +222,7 @@ const en = {
     cards: [
       {
         title: "Funds locked by smart contract",
-        description: "Neither the guest, the host, nor SafeTrust can move the money alone.",
+        description: "Neither the guest, the host, nor SafetyEssentials Labs can move the money alone.",
         factLabel: "Release rule",
         factValue: "2-of-2",
         note: "Soroban smart contract",
@@ -246,11 +246,11 @@ const en = {
 
   contributors: {
     eyebrow: "Contributors",
-    title: "Meet the visionaries building SafeTrust",
+    title: "Meet the visionaries building SafetyEssentials Labs",
     subtitle:
       "Celebrating the developers bringing security and trust to home and hotel rentals. A vibrant community of {count} contributors.",
-    logoAlt: "SafeTrust logo",
-    logoLabel: "Safetrustcr logo & security escrows",
+    logoAlt: "SafetyEssentials Labs logo",
+    logoLabel: "SafetyEssentials Labs logo & security escrows",
     placeholder: "Contributor",
     commits: "Commits",
     profile: "Profile",
@@ -262,7 +262,7 @@ const en = {
     title: "We have every answer",
     titleAccent: "you need",
     subtitle:
-      "Common questions about SafeTrust, how escrow protects guests and hosts, and the technology behind it.",
+      "Common questions about SafetyEssentials Labs, how escrow protects guests and hosts, and the technology behind it.",
     tabsLabel: "Question categories",
     categories: [
       {
@@ -270,20 +270,20 @@ const en = {
         label: "About SafeTrust",
         items: [
           {
-            q: "What is SafeTrust?",
-            a: "SafeTrust is a decentralized escrow platform for renting homes and booking hotel stays. When a guest books, the rent and security deposit are locked in a smart contract on Stellar instead of going straight to the host or to a booking company. The host is paid once check-in is confirmed, and the deposit goes back to the guest after check-out.",
+            q: "What is SafetyEssentials Labs?",
+            a: "SafetyEssentials Labs is a decentralized escrow platform for renting homes and booking hotel stays. When a guest books, the rent and security deposit are locked in a smart contract on Stellar instead of going straight to the host or to a booking company. The host is paid once check-in is confirmed, and the deposit goes back to the guest after check-out.",
           },
           {
             q: "What problems do today's rental and booking platforms have?",
             a: "Guests often send money to people they've never met and hope the place is real, so fake listings and scams are common. Deposits can be held for weeks or kept without a clear reason. Hosts face chargebacks and cancellations after they've already handed over the keys. And the big platforms sit in the middle: they hold the money, charge high service fees, and decide disputes behind closed doors.",
           },
           {
-            q: "How does SafeTrust solve them?",
-            a: "The money waits in an on-chain escrow that no one can move alone: not the guest, not the host, and not SafeTrust. Releasing it takes both sides (2-of-2 signatures). Hosts can see the full payment is locked before they hand over the keys, and guests know their deposit comes back automatically. Every step is recorded on Stellar, so both sides can check it, and damage claims follow rules and evidence that both can see.",
+            q: "How does SafetyEssentials Labs solve them?",
+            a: "The money waits in an on-chain escrow that no one can move alone: not the guest, not the host, and not SafetyEssentials Labs. Releasing it takes both sides (2-of-2 signatures). Hosts can see the full payment is locked before they hand over the keys, and guests know their deposit comes back automatically. Every step is recorded on Stellar, so both sides can check it, and damage claims follow rules and evidence that both can see.",
           },
           {
-            q: "Where is SafeTrust built?",
-            a: "On Stellar, using Soroban smart contracts. Stellar settles payments in about 5 seconds for a fraction of a cent and supports stablecoins like USDC. SafeTrust is live on Stellar testnet today, and the code is open source on GitHub.",
+            q: "Where is SafetyEssentials Labs built?",
+            a: "On Stellar, using Soroban smart contracts. Stellar settles payments in about 5 seconds for a fraction of a cent and supports stablecoins like USDC. SafetyEssentials Labs is live on Stellar testnet today, and the code is open source on GitHub.",
           },
         ],
       },
@@ -305,7 +305,7 @@ const en = {
           },
           {
             q: "Is my personal and payment information private?",
-            a: "Yes. You pay from your own wallet, so no card or bank details are shared with the host or stored by SafeTrust, and there are no passwords to leak: you approve each step with your wallet. The public ledger shows wallet addresses and amounts, not your name.",
+            a: "Yes. You pay from your own wallet, so no card or bank details are shared with the host or stored by SafetyEssentials Labs, and there are no passwords to leak: you approve each step with your wallet. The public ledger shows wallet addresses and amounts, not your name.",
           },
         ],
       },
@@ -314,20 +314,20 @@ const en = {
         label: "General & technical",
         items: [
           {
-            q: "Do I need a crypto wallet to use SafeTrust?",
-            a: "Yes. SafeTrust works with Freighter, a free Stellar wallet for your browser. Install it, create an account and press Connect Wallet. While SafeTrust is on testnet, you use free test funds, not real money.",
+            q: "Do I need a crypto wallet to use SafetyEssentials Labs?",
+            a: "Yes. SafetyEssentials Labs works with Freighter, a free Stellar wallet for your browser. Install it, create an account and press Connect Wallet. While SafetyEssentials Labs is on testnet, you use free test funds, not real money.",
           },
           {
             q: "Which currency do I pay in?",
             a: "In USDC, a stablecoin backed by the US dollar, so the price you see doesn't swing like other crypto. Stellar network fees are paid in XLM and cost a fraction of a cent.",
           },
           {
-            q: "Does SafeTrust charge fees?",
-            a: "On testnet, SafeTrust is free to try: you use test funds and only pay Stellar's tiny network fee in test XLM. Any platform fee for mainnet will be published before launch.",
+            q: "Does SafetyEssentials Labs charge fees?",
+            a: "On testnet, SafetyEssentials Labs is free to try: you use test funds and only pay Stellar's tiny network fee in test XLM. Any platform fee for mainnet will be published before launch.",
           },
           {
-            q: "Is SafeTrust safe? Has it been audited?",
-            a: "Funds are held by an open-source Soroban smart contract, not by a company, and releasing them needs both signatures. Anyone can review the contracts on GitHub. A professional security audit is planned before the mainnet launch. Keep your wallet's recovery phrase safe: no one, including SafeTrust, can recover it for you.",
+            q: "Is SafetyEssentials Labs safe? Has it been audited?",
+            a: "Funds are held by an open-source Soroban smart contract, not by a company, and releasing them needs both signatures. Anyone can review the contracts on GitHub. A professional security audit is planned before the mainnet launch. Keep your wallet's recovery phrase safe: no one, including SafetyEssentials Labs, can recover it for you.",
           },
         ],
       },
@@ -351,7 +351,7 @@ const en = {
 
   footer: {
     stayUpdated: "Stay Updated",
-    followDesc: "Follow SafeTrust for testnet releases and launch news.",
+    followDesc: "Follow SafetyEssentials Labs for testnet releases and launch news.",
     followX: "Follow on X",
     starGithub: "Star on GitHub",
     columns: {

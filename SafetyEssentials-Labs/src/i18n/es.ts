@@ -3,7 +3,7 @@ import type en from "./en";
 
 const es: typeof en = {
   meta: {
-    title: "SafeTrust — Escrow para alquilar casas y hoteles en Stellar",
+    title: "SafetyEssentials Labs — Escrow para alquilar casas y hoteles en Stellar",
     description:
       "Reserva casas y hoteles con el alquiler y el depósito resguardados en un contrato inteligente en Stellar. El anfitrión cobra tras el check-in y el huésped recupera su depósito después del check-out.",
   },
@@ -15,7 +15,7 @@ const es: typeof en = {
       rentals: "Alquileres",
       faq: "Preguntas",
     },
-    logoAlt: "Logo de SafeTrust",
+    logoAlt: "Logo de SafetyEssentials Labs",
     openMenu: "Abrir menú de navegación",
     closeMenu: "Cerrar menú de navegación",
     language: "Idioma",
@@ -41,7 +41,7 @@ const es: typeof en = {
   },
 
   hero: {
-    ariaLabel: "Escrow de SafeTrust para alquilar casas y hoteles",
+    ariaLabel: "Escrow de SafetyEssentials Labs para alquilar casas y hoteles",
     badge: "Construido en Stellar",
     headline: "Alquileres con escrow en el que puedes",
     headlineAccent: "confiar.",
@@ -147,7 +147,7 @@ const es: typeof en = {
     bookWithEscrow: "Reservar con escrow",
     messageHost: "Escribir al anfitrión",
     messageNote:
-      "Conversa con el anfitrión dentro de la app de SafeTrust. Tu dinero sigue en escrow mientras hablan. No se paga nada hasta que ambos confirmen.",
+      "Conversa con el anfitrión dentro de la app de SafetyEssentials Labs. Tu dinero sigue en escrow mientras hablan. No se paga nada hasta que ambos confirmen.",
     flowLabel: "Estado del escrow",
     stages: [
       { title: "Fondos bloqueados en escrow", sub: "Alquiler + depósito en un contrato Soroban" },
@@ -179,10 +179,10 @@ const es: typeof en = {
   },
 
   benefits: {
-    eyebrow: "POR QUÉ SAFETRUST",
+    eyebrow: "POR QUÉ SAFETYESSENTIALS LABS",
     headline: "Beneficios clave para",
     headlineAccent: "huéspedes y anfitriones",
-    subtitle: "Ocho razones para alquilar con SafeTrust en lugar de enviarle dinero a un desconocido.",
+    subtitle: "Ocho razones para alquilar con SafetyEssentials Labs en lugar de enviarle dinero a un desconocido.",
     tabsLabel: "Categorías de funciones",
     tabs: { all: "Todo", security: "Seguridad", payments: "Pagos", trust: "Confianza" },
     features: {
@@ -202,7 +202,7 @@ const es: typeof en = {
   },
 
   howItWorks: {
-    ariaLabel: "Cómo funciona un escrow de alquiler de SafeTrust",
+    ariaLabel: "Cómo funciona un escrow de alquiler de SafetyEssentials Labs",
     eyebrow: "CÓMO FUNCIONA",
     headline: "Cuatro pasos.",
     headlineAccent: "Cero intermediarios.",
@@ -224,7 +224,7 @@ const es: typeof en = {
     cards: [
       {
         title: "Fondos bloqueados por contrato inteligente",
-        description: "Ni el huésped, ni el anfitrión, ni SafeTrust pueden mover el dinero por sí solos.",
+        description: "Ni el huésped, ni el anfitrión, ni SafetyEssentials Labs pueden mover el dinero por sí solos.",
         factLabel: "Regla de liberación",
         factValue: "2 de 2",
         note: "Contrato inteligente Soroban",
@@ -248,11 +248,11 @@ const es: typeof en = {
 
   contributors: {
     eyebrow: "Colaboradores",
-    title: "Conoce a quienes construyen SafeTrust",
+    title: "Conoce a quienes construyen SafetyEssentials Labs",
     subtitle:
       "Celebramos a los desarrolladores que llevan seguridad y confianza al alquiler de casas y hoteles. Una comunidad vibrante de {count} colaboradores.",
-    logoAlt: "Logo de SafeTrust",
-    logoLabel: "Logo de Safetrustcr y escrows seguros",
+    logoAlt: "Logo de SafetyEssentials Labs",
+    logoLabel: "Logo de SafetyEssentials Labs y escrows seguros",
     placeholder: "Colaborador",
     commits: "Commits",
     profile: "Perfil",
@@ -264,7 +264,7 @@ const es: typeof en = {
     title: "Tenemos todas las respuestas",
     titleAccent: "que necesitas",
     subtitle:
-      "Preguntas comunes sobre SafeTrust, cómo el escrow protege a huéspedes y anfitriones, y la tecnología detrás.",
+      "Preguntas comunes sobre SafetyEssentials Labs, cómo el escrow protege a huéspedes y anfitriones, y la tecnología detrás.",
     tabsLabel: "Categorías de preguntas",
     categories: [
       {
@@ -272,20 +272,20 @@ const es: typeof en = {
         label: "Sobre SafeTrust",
         items: [
           {
-            q: "¿Qué es SafeTrust?",
-            a: "SafeTrust es una plataforma de escrow descentralizado para alquilar casas y reservar estadías en hoteles. Cuando un huésped reserva, el alquiler y el depósito de garantía se bloquean en un contrato inteligente en Stellar, en lugar de ir directo al anfitrión o a una empresa de reservas. El anfitrión cobra cuando se confirma el check-in, y el depósito vuelve al huésped después del check-out.",
+            q: "¿Qué es SafetyEssentials Labs?",
+            a: "SafetyEssentials Labs es una plataforma de escrow descentralizado para alquilar casas y reservar estadías en hoteles. Cuando un huésped reserva, el alquiler y el depósito de garantía se bloquean en un contrato inteligente en Stellar, en lugar de ir directo al anfitrión o a una empresa de reservas. El anfitrión cobra cuando se confirma el check-in, y el depósito vuelve al huésped después del check-out.",
           },
           {
             q: "¿Qué problemas tienen hoy las plataformas de alquiler y reservas?",
             a: "Los huéspedes suelen enviar dinero a personas que no conocen y esperar que el lugar sea real, por eso los anuncios falsos y las estafas son comunes. Los depósitos pueden quedar retenidos durante semanas o no devolverse sin una razón clara. Los anfitriones sufren contracargos y cancelaciones después de haber entregado las llaves. Y las grandes plataformas están en el medio: retienen el dinero, cobran comisiones altas y deciden las disputas a puerta cerrada.",
           },
           {
-            q: "¿Cómo los resuelve SafeTrust?",
-            a: "El dinero espera en un escrow on-chain que nadie puede mover por sí solo: ni el huésped, ni el anfitrión, ni SafeTrust. Para liberarlo se necesitan ambas partes (2 de 2 firmas). Los anfitriones ven que el pago completo está bloqueado antes de entregar las llaves, y los huéspedes saben que su depósito vuelve automáticamente. Cada paso queda registrado en Stellar para que ambos puedan verificarlo, y los reclamos por daños siguen reglas y evidencia que los dos pueden ver.",
+            q: "¿Cómo los resuelve SafetyEssentials Labs?",
+            a: "El dinero espera en un escrow on-chain que nadie puede mover por sí solo: ni el huésped, ni el anfitrión, ni SafetyEssentials Labs. Para liberarlo se necesitan ambas partes (2 de 2 firmas). Los anfitriones ven que el pago completo está bloqueado antes de entregar las llaves, y los huéspedes saben que su depósito vuelve automáticamente. Cada paso queda registrado en Stellar para que ambos puedan verificarlo, y los reclamos por daños siguen reglas y evidencia que los dos pueden ver.",
           },
           {
-            q: "¿Sobre qué está construido SafeTrust?",
-            a: "Sobre Stellar, con contratos inteligentes Soroban. Stellar liquida pagos en unos 5 segundos por una fracción de centavo y soporta stablecoins como USDC. SafeTrust ya está en vivo en Stellar testnet y su código es abierto en GitHub.",
+            q: "¿Sobre qué está construido SafetyEssentials Labs?",
+            a: "Sobre Stellar, con contratos inteligentes Soroban. Stellar liquida pagos en unos 5 segundos por una fracción de centavo y soporta stablecoins como USDC. SafetyEssentials Labs ya está en vivo en Stellar testnet y su código es abierto en GitHub.",
           },
         ],
       },
@@ -307,7 +307,7 @@ const es: typeof en = {
           },
           {
             q: "¿Mi información personal y de pago es privada?",
-            a: "Sí. Pagas desde tu propia billetera, así que ni tu tarjeta ni tus datos bancarios se comparten con el anfitrión ni los guarda SafeTrust, y no hay contraseñas que filtrar: apruebas cada paso con tu billetera. El registro público muestra direcciones de billetera y montos, no tu nombre.",
+            a: "Sí. Pagas desde tu propia billetera, así que ni tu tarjeta ni tus datos bancarios se comparten con el anfitrión ni los guarda SafetyEssentials Labs, y no hay contraseñas que filtrar: apruebas cada paso con tu billetera. El registro público muestra direcciones de billetera y montos, no tu nombre.",
           },
         ],
       },
@@ -316,20 +316,20 @@ const es: typeof en = {
         label: "General y técnico",
         items: [
           {
-            q: "¿Necesito una billetera cripto para usar SafeTrust?",
-            a: "Sí. SafeTrust funciona con Freighter, una billetera gratuita de Stellar para tu navegador. Instálala, crea una cuenta y presiona Conectar billetera. Mientras SafeTrust esté en testnet, usas fondos de prueba gratuitos, no dinero real.",
+            q: "¿Necesito una billetera cripto para usar SafetyEssentials Labs?",
+            a: "Sí. SafetyEssentials Labs funciona con Freighter, una billetera gratuita de Stellar para tu navegador. Instálala, crea una cuenta y presiona Conectar billetera. Mientras SafetyEssentials Labs esté en testnet, usas fondos de prueba gratuitos, no dinero real.",
           },
           {
             q: "¿En qué moneda pago?",
             a: "En USDC, una stablecoin respaldada por el dólar estadounidense, así que el precio que ves no fluctúa como otras criptomonedas. Las comisiones de la red Stellar se pagan en XLM y cuestan una fracción de centavo.",
           },
           {
-            q: "¿SafeTrust cobra comisiones?",
-            a: "En testnet, probar SafeTrust es gratis: usas fondos de prueba y solo pagas la mínima comisión de red de Stellar en XLM de prueba. Cualquier comisión de la plataforma para mainnet se publicará antes del lanzamiento.",
+            q: "¿SafetyEssentials Labs cobra comisiones?",
+            a: "En testnet, probar SafetyEssentials Labs es gratis: usas fondos de prueba y solo pagas la mínima comisión de red de Stellar en XLM de prueba. Cualquier comisión de la plataforma para mainnet se publicará antes del lanzamiento.",
           },
           {
-            q: "¿Es seguro SafeTrust? ¿Está auditado?",
-            a: "Los fondos los resguarda un contrato inteligente Soroban de código abierto, no una empresa, y liberarlos requiere ambas firmas. Cualquiera puede revisar los contratos en GitHub. Hay una auditoría de seguridad profesional planificada antes del lanzamiento en mainnet. Guarda bien la frase de recuperación de tu billetera: nadie, ni siquiera SafeTrust, puede recuperarla por ti.",
+            q: "¿Es seguro SafetyEssentials Labs? ¿Está auditado?",
+            a: "Los fondos los resguarda un contrato inteligente Soroban de código abierto, no una empresa, y liberarlos requiere ambas firmas. Cualquiera puede revisar los contratos en GitHub. Hay una auditoría de seguridad profesional planificada antes del lanzamiento en mainnet. Guarda bien la frase de recuperación de tu billetera: nadie, ni siquiera SafetyEssentials Labs, puede recuperarla por ti.",
           },
         ],
       },
@@ -353,7 +353,7 @@ const es: typeof en = {
 
   footer: {
     stayUpdated: "Mantente al día",
-    followDesc: "Sigue a SafeTrust para enterarte de versiones en testnet y noticias del lanzamiento.",
+    followDesc: "Sigue a SafetyEssentials Labs para enterarte de versiones en testnet y noticias del lanzamiento.",
     followX: "Seguir en X",
     starGithub: "Estrella en GitHub",
     columns: {

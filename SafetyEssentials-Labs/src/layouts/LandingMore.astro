@@ -1,0 +1,127 @@
+---
+import DiscoverSafeTrust from "../components/Features/DiscoverSafeTrust.astro";
+import KeyBenefits from "../components/Features/KeyBenefits.astro";
+import HowItWorksSection from "../components/HowItWorks/HowItWorksSection.astro";
+import SecuritySection from "../components/SecuritySection.astro";
+import Contributors from "../components/Contributors.astro";
+import FAQ from "../components/FAQ.astro";
+import FinalCTA from "../components/FinalCTA.astro";
+import Footer from "../components/Footer.astro";
+import "../styles/theme.css";
+import "../styles/glass.css";
+import { languages, useTranslations, getLang } from "../i18n";
+
+const lang = getLang(Astro.currentLocale);
+const t = useTranslations(lang);
+const site = Astro.site ?? Astro.url;
+---
+
+<html lang={lang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <title>{t.meta.title} — Features & Security</title>
+    <meta name="description" content={t.meta.description} />
+    <link rel="canonical" href={new URL("/more", site)} />
+    {Object.entries(languages).map(([code, l]) => (
+      <link rel="alternate" hreflang={code} href={new URL(l.path, site)} />
+    ))}
+    <script is:inline>
+      (() => {
+        document.documentElement.classList.add("js");
+        const stored = localStorage.getItem("theme");
+        const dark = stored === "dark" || (stored !== "light" && matchMedia("(prefers-color-scheme: dark)").matches);
+        document.documentElement.classList.toggle("dark", dark);
+      })();
+    </script>
+  </head>
+  <body>
+    <!-- Back link -->
+    <div class="page-back">
+      <a href="/" class="page-back__link">
+        <svg viewBox="0 0 20 20" fill="none" aria-hidden="true" width="18" height="18">
+          <path d="M16 10H4M9 15l-5-5 5-5" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        Back to rentals
+      </a>
+    </div>
+
+    <DiscoverSafeTrust />
+    <KeyBenefits />
+    <HowItWorksSection />
+    <SecuritySection />
+    <Contributors />
+    <FAQ />
+    <FinalCTA />
+    <Footer />
+  </body>
+</html>
+
+<style>
+  body {
+    background: var(--background);
+  }
+
+  .page-back {
+    display: flex;
+    padding: 1.25rem 1.5rem 0;
+    max-width: 1360px;
+    margin: 0 auto;
+  }
+
+  .page-back__link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.55rem 1.1rem;
+    border-radius: 999px;
+    border: 1px solid var(--border-subtle);
+    background: var(--surface-white);
+    color: var(--foreground-secondary);
+    font-size: 0.9375rem;
+    font-weight: 500;
+    text-decoration: none;
+    transition: transform 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+  }
+
+  :global(html.dark) .page-back__link {
+    background: var(--glass-bg);
+    border-color: var(--border-hairline);
+    color: var(--on-dark-subtle);
+  }
+
+  .page-back__link:hover {
+    transform: translateX(-2px);
+    border-color: var(--brand-accent);
+    color: var(--brand-primary);
+  }
+
+  .page-back__link:focus-visible {
+    outline: 2px solid var(--orange-vivid);
+    outline-offset: 3px;
+  }
+
+  .page-back__link svg {
+    flex-shrink: 0;
+    transition: transform 0.2s ease;
+  }
+
+  .page-back__link:hover svg {
+    transform: translateX(-3px);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .page-back__link,
+    .page-back__link svg {
+      transition: none;
+    }
+  }
+</style>

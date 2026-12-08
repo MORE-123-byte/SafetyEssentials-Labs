@@ -3,7 +3,7 @@ import react from "@astrojs/react";
 import icon from "astro-icon";
 
 export default defineConfig({
-  site: "https://safetrustcr.vercel.app",
+  site: "https://safetyessentials-labs.vercel.app",
   // English at "/", Spanish at "/es/"
   i18n: {
     defaultLocale: "en",

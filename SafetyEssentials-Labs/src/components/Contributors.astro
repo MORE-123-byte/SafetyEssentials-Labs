@@ -13,7 +13,7 @@ interface Contributor {
   contributions: number;
 }
 
-const REPO_URL = "https://github.com/safetrustcr/landing-SafeTrust";
+const REPO_URL = "https://github.com/safetyessentials-labs/SafetyEssentials-Labs";
 
 let contributors: Contributor[] = [];
 try {
@@ -24,7 +24,7 @@ try {
     headers.Authorization = `Bearer ${import.meta.env.GITHUB_TOKEN}`;
   }
   const res = await fetch(
-    "https://api.github.com/repos/safetrustcr/landing-SafeTrust/contributors?per_page=12",
+    "https://api.github.com/repos/safetyessentials-labs/SafetyEssentials-Labs/contributors?per_page=12",
     { headers }
   );
   if (res.ok) {
